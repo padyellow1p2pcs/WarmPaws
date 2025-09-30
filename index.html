@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WarmPaws – Squad and Shuffles</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fcff;
+      color: #003366;
+      overflow-x: hidden;
+    }
+
+    /* Wave header */
+    header {
+      background: linear-gradient(135deg, #00b4d8, #0077b6);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      position: relative;
+    }
+    header h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 0;
+    }
+    header p {
+      font-size: 20px;
+      margin: 10px 0 0;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      bottom: -50px;
+      left: 0;
+      width: 100%;
+      height: 100px;
+      background: url('https://svgshare.com/i/13rj.svg') repeat-x;
+      background-size: cover;
+    }
+
+    /* Hero section */
+    .hero {
+      text-align: center;
+      padding: 100px 20px 60px;
+      background: #caf0f8;
+      position: relative;
+    }
+    .hero h2 {
+      font-size: 32px;
+      color: #03045e;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #023e8a;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .hero::before {
+      content: "🐾";
+      font-size: 60px;
+      position: absolute;
+      top: 30px;
+      left: 30px;
+      opacity: 0.2;
+    }
+    .hero::after {
+      content: "🐾";
+      font-size: 60px;
+      position: absolute;
+      bottom: 30px;
+      right: 30px;
+      opacity: 0.2;
+    }
+
+    /* Features */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 60px 20px;
+      background: white;
+      position: relative;
+    }
+    .feature {
+      padding: 25px;
+      background: #90e0ef;
+      border-radius: 16px;
+      text-align: center;
+      color: #03045e;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .feature:hover {
+      transform: scale(1.05);
+    }
+    .feature h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    /* CTA section with wave */
+    .cta {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      position: relative;
+    }
+    .cta h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+    .cta button {
+      padding: 15px 30px;
+      border: none;
+      border-radius: 50px;
+      background: #90e0ef;
+      color: #03045e;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+    .cta::before {
+      content: "";
+      position: absolute;
+      top: -50px;
+      left: 0;
+      width: 100%;
+      height: 100px;
+      background: url('https://svgshare.com/i/13rj.svg') repeat-x;
+      background-size: cover;
+      transform: rotate(180deg);
+    }
+
+    /* Footer */
+    footer {
+      background: #03045e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🐾 WarmPaws</h1>
+    <p>Squad and Shuffles</p>
+  </header>
+
+  <section class="hero">
+    <h2>Rescue • Adopt • Love</h2>
+    <p>Join WarmPaws Squad and make a difference — report strays, adopt dogs, and support community rescue programs.</p>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <h3>📍 Stray Reporting</h3>
+      <p>Report stray dogs with photo and GPS location.</p>
+    </div>
+    <div class="feature">
+      <h3>🐶 Adoption Listings</h3>
+      <p>Browse healthy, loving dogs waiting for their new homes.</p>
+    </div>
+    <div class="feature">
+      <h3>📢 Lost & Found</h3>
+      <p>Reunite lost pets with their owners through our “Paws Wall”.</p>
+    </div>
+    <div class="feature">
+      <h3>🤝 Community</h3>
+      <p>Connect with rescuers, vets, and LGUs for safer communities.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Be Part of WarmPaws</h2>
+    <p>Help reduce strays, support adoptions, and create a compassionate city.</p>
+    <button>Join Us</button>
+  </section>
+
+  <footer>
+    <p>📧 warmpaws@email.com | 📞 0912-345-6789</p>
+    <p>© 2025 WarmPaws. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
